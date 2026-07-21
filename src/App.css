@@ -1,0 +1,91 @@
+*, *:beofre, *after {
+   margin: 0;
+   padding: 0;
+   list-style: none;
+   box-sizing: border-box;
+}
+html {
+   scroll-behavior: smooth;
+}
+body {
+   font-family: 'sans-serif';
+   background: rgb(43, 63, 172);
+    margin: 0;
+   color: white;
+   height: 100vh;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+#root{
+    width: 100%;
+    max-width: 300px;
+}
+
+.container{
+    padding: 15px;
+    border-radius: 12px;
+    background: rgba(8, 19, 173, 0.664);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.5);
+    padding-bottom: 25px;
+}
+.display{
+    padding: 15px;
+    font-size: 2rem;
+    overflow-x: auto;
+    font-weight: bold;
+    font-family: "poppins";
+    text-align: right;
+    letter-spacing: 2;
+    margin-bottom: 10px;
+}
+
+.keypad{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+.btn{
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 6px;
+    border: none;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+}
+.btn:active{
+    transform: scale(0.95);
+}
+.btn.number{
+    background-color: rgb(53, 80, 238);
+}
+.btn.operator{
+    background-color: rgb(238, 134, 64);
+}
+.btn.equal{
+    background-color: rgb(3, 228, 3);
+    grid-column: span 2;
+}
+.btn:first-child{
+    background-color: red;
+}
+.btn:nth-child(2) {
+    background-color: rgb(238, 160, 107);
+}
+.btn:nth-last-child(2) {
+    background-color: rgb(53, 80, 238);
+}
+
+::-webkit-scrollbar{
+    background-color: rgb(43, 63, 172);
+    height: 15px;
+    margin: 15px;
+    
+}
+::-webkit-scrollbar-thumb{
+    background-color: rgba(8, 19, 173, 0.664);
+    border-radius: 10px;
+    border: 4px solid rgb(43, 63, 172);
+    cursor: pointer;
+}
